@@ -6,6 +6,12 @@ Play a sprite sheet and its sound with one GDScript call. Overlapping hits each 
 
 [Download the Godot project](https://github.com/hotrod11194/pipflare-godot/releases/latest/download/Pipflare-Godot-Effects.zip) · [Read the player script](addons/pipflare/pipflare.gd) · [Try the browser editor](https://pipflare-studio.bloomy-jam-0752.chatgpt.site/?via=github)
 
+## Fix hit sounds that stop when an enemy dies
+
+[Download Spark Range for Godot 4](https://github.com/hotrod11194/pipflare-godot/releases/download/v1.0.0/Godot-Hit-Feedback.zip) and press **1–3** in quick succession. Press **B** to switch the parent of each effect. Compare a hit attached to a disappearing enemy with one that finishes on the level. [Read the short tutorial](https://pipflare-studio.bloomy-jam-0752.chatgpt.site/godot-pixel-effects/?via=github#overlap).
+
+Both projects are free under MIT. You can use your own strips and WAVs, or [preview a sword parry](https://pipflare-studio.bloomy-jam-0752.chatgpt.site/?via=github&fx=parry#studio) from the optional [500-effect Studio pack for $2.50](https://hotrod5208.gumroad.com/l/pipflare?utm_source=godot_parry&utm_medium=referral&utm_campaign=studio).
+
 ## Add a hit or pickup to your game
 
 Copy `addons/pipflare` into your project. There is no autoload or editor setup. From a `Node2D` in the scene tree, use the following code.
