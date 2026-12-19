@@ -1,0 +1,6 @@
+.godot/
+.import/
+*.import
+export_presets.cfg
+builds/
+.DS_Store

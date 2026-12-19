@@ -1,0 +1,19 @@
+; Open in Godot 4, allow the PNG and WAV imports to complete, then press F5.
+config_version=5
+
+[application]
+config/name="Pipflare - Pulse Relay"
+run/main_scene="res://relay.tscn"
+config/features=PackedStringArray("4.0", "GL Compatibility")
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=0
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.055, 0.055, 0.098, 1)
